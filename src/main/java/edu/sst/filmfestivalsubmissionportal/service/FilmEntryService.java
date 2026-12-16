@@ -1,0 +1,7 @@
+package edu.sst.filmfestivalsubmissionportal.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class FilmEntryService {
+}
